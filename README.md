@@ -1,3 +1,5 @@
+<img width="1919" height="1079" alt="e-commerce-web-app" src="https://github.com/user-attachments/assets/de01e8c9-ce70-44cf-b010-12df1dddc397" />
+
 # ⚡ Nimbus — Modern E-Commerce Platform
 
 A feature-rich, high-performance e-commerce web application built with **Next.js (App Router)**, **Tailwind CSS**, **Drizzle ORM**, and **PostgreSQL**. Designed with dark mode, fluid animations, glassmorphism UI, real-time cart state management, and cloud database integration.
